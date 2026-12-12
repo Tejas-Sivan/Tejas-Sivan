@@ -38,10 +38,10 @@
 
 ### Experience
 
-**AI Intern, Aerionix** · Sep 2025 – Dec 2025
+**AI Intern, Aerionix** · Sep 2025 – Dec 2025<br/>
 Built an end-to-end Python + OpenCV + OCR pipeline that extracts clamp-meter readings from industrial video and stores them in SQL, eliminating manual data entry; made it robust to noisy footage and changing light. Developed backend features for an LLM-powered error-diagnosis assistant that turns raw error logs into root-cause analysis and suggested fixes, including multilingual responses.
 
-**Research Intern, IIT Jodhpur** · Jun 2025 – Jul 2025
+**Research Intern, IIT Jodhpur** · Jun 2025 – Jul 2025<br/>
 Designed, trained and integrated the voice module of a multimodal (face + speech) emotion recognition system: a 4-class speech emotion model built on acoustic features with SVM + MLP fusion, reaching **97% accuracy**.
 
 ---
