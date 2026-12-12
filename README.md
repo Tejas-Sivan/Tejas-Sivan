@@ -48,14 +48,23 @@ Designed, trained and integrated the voice module of a multimodal (face + speech
 
 ### Tech stack
 
-| | |
-|---|---|
-| **Languages** | Python · C · Java · SQL · JavaScript |
-| **ML / DL** | PyTorch · TensorFlow · scikit-learn · XGBoost · CatBoost · CNNs · MLPs · SVMs |
-| **Computer Vision** | OpenCV · OCR · YOLOv8 · LBP / DCT features · video processing |
-| **GenAI & Speech** | LLMs · RAG · Hugging Face · speech emotion recognition |
-| **Data & MLOps** | NumPy · Pandas · SHAP · Hyperopt · CUDA · RAPIDS cuML · Jupyter |
-| **Software** | MySQL · Oracle SQL · React · HTML/CSS · Git · Linux · Android |
+**Languages**<br/>
+<img src="https://img.shields.io/badge/Python-1D4ED8?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/C-1D4ED8?style=flat-square&logo=c&logoColor=white" alt="C"/> <img src="https://img.shields.io/badge/Java-1D4ED8?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/SQL-1D4ED8?style=flat-square" alt="SQL"/> <img src="https://img.shields.io/badge/JavaScript-1D4ED8?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/>
+
+**ML / DL**<br/>
+<img src="https://img.shields.io/badge/PyTorch-B91C1C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/> <img src="https://img.shields.io/badge/TensorFlow-B91C1C?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/> <img src="https://img.shields.io/badge/scikit--learn-B91C1C?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/> <img src="https://img.shields.io/badge/XGBoost-B91C1C?style=flat-square" alt="XGBoost"/> <img src="https://img.shields.io/badge/CatBoost-B91C1C?style=flat-square" alt="CatBoost"/> <img src="https://img.shields.io/badge/CNNs-B91C1C?style=flat-square" alt="CNNs"/> <img src="https://img.shields.io/badge/MLPs-B91C1C?style=flat-square" alt="MLPs"/> <img src="https://img.shields.io/badge/SVMs-B91C1C?style=flat-square" alt="SVMs"/>
+
+**Computer Vision**<br/>
+<img src="https://img.shields.io/badge/OpenCV-6D28D9?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/> <img src="https://img.shields.io/badge/OCR-6D28D9?style=flat-square" alt="OCR"/> <img src="https://img.shields.io/badge/YOLOv8-6D28D9?style=flat-square" alt="YOLOv8"/> <img src="https://img.shields.io/badge/LBP%20features-6D28D9?style=flat-square" alt="LBP features"/> <img src="https://img.shields.io/badge/DCT%20features-6D28D9?style=flat-square" alt="DCT features"/> <img src="https://img.shields.io/badge/Video%20processing-6D28D9?style=flat-square" alt="Video processing"/>
+
+**GenAI & Speech**<br/>
+<img src="https://img.shields.io/badge/LLMs-B45309?style=flat-square" alt="LLMs"/> <img src="https://img.shields.io/badge/RAG-B45309?style=flat-square" alt="RAG"/> <img src="https://img.shields.io/badge/Hugging%20Face-B45309?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face"/> <img src="https://img.shields.io/badge/Speech%20emotion%20recognition-B45309?style=flat-square" alt="Speech emotion recognition"/>
+
+**Data & MLOps**<br/>
+<img src="https://img.shields.io/badge/NumPy-047857?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/> <img src="https://img.shields.io/badge/Pandas-047857?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/SHAP-047857?style=flat-square" alt="SHAP"/> <img src="https://img.shields.io/badge/Hyperopt-047857?style=flat-square" alt="Hyperopt"/> <img src="https://img.shields.io/badge/CUDA-047857?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA"/> <img src="https://img.shields.io/badge/RAPIDS%20cuML-047857?style=flat-square&logo=nvidia&logoColor=white" alt="RAPIDS cuML"/> <img src="https://img.shields.io/badge/Jupyter-047857?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
+
+**Software**<br/>
+<img src="https://img.shields.io/badge/MySQL-334155?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/Oracle%20SQL-334155?style=flat-square" alt="Oracle SQL"/> <img src="https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/HTML-334155?style=flat-square&logo=html5&logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-334155?style=flat-square&logo=css&logoColor=white" alt="CSS"/> <img src="https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=white" alt="Linux"/> <img src="https://img.shields.io/badge/Android-334155?style=flat-square&logo=android&logoColor=white" alt="Android"/>
 
 ---
 
